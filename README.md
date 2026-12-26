@@ -2,7 +2,8 @@
 
 专为微软 Office Android 系列应用（`sharedUserId="com.microsoft.office"`）设计的 **LibXposed API 102** 模块：在不修改原版 APK 签名与不破坏 Google Play 自动更新的前提下，为每个同 UID 组件隔离各自的 `AndroidKeyStore` `"AdalKey"` 主密钥别名，解决 `Word`、`Excel`、`PowerPoint`、`OneNote`、`Microsoft 365 (Copilot)` 之间互相覆盖凭证密钥导致的“偶尔首开掉登录 / 需要修复账户 / `Failed to decrypt with key:AdalKey`”问题。
 
-- **仓库地址**: https://github.com/Marukon/OfficeAdalKeyIsolator
+- **代码仓库地址**: https://github.com/Marukon/OfficeAdalKeyIsolator
+- **分发仓库地址**: https://github.com/Xposed-Modules-Repo/io.github.marukon.adalkeyisolator
 - **应用名称**: `OfficeAdalKeyIsolator`（包名 `io.github.marukon.adalkeyisolator`）
 - **最低系统要求**: Android 13+（API 33+），LSPosed 1.9.3+（LibXposed API 102）
 
