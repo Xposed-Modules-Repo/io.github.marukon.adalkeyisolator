@@ -1,1 +1,1 @@
-微软 Office Android 套件AdalKey 密钥别名按包名隔离模块，解决反复登录问题。
+解决 Word、Excel、PowerPoint、OneNote、Microsoft 365 (Copilot) 之间互相覆盖凭证密钥导致的“偶尔首开掉登录 / 需要修复账户”问题。
